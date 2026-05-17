@@ -1,0 +1,9 @@
+{
+  "_comment": "Rúbrica de scoring del dominio. Cada cambio se valida con coches-criterios y queda trazado en cambios[].",
+  "version": "0.1.0",
+  "factores": [],
+  "pesos_normalizados": true,
+  "descartes_automaticos": [],
+  "umbral_top": 7.0,
+  "cambios": []
+}

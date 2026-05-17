@@ -1,0 +1,5 @@
+{
+  "_comment": "Todos los items vistos por el sistema, con hash determinístico para dedup entre lotes y ejecuciones.",
+  "total": 0,
+  "items": {}
+}

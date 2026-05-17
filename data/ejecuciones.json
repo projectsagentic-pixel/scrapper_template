@@ -1,0 +1,4 @@
+{
+  "_comment": "Log de ejecuciones del orquestador (id, fecha, slices, métricas, duración).",
+  "ejecuciones": []
+}

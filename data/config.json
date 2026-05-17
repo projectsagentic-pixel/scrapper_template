@@ -1,0 +1,12 @@
+{
+  "_comment": "Plantilla genérica. Cada dominio sobreescribe los campos relevantes y añade los suyos.",
+  "dominio": "<rellenar — ej: negocios, licitaciones>",
+  "objetivo_total_por_ejecucion": 100,
+  "lotes_por_ejecucion": 5,
+  "items_por_lote": 20,
+  "lotes_en_paralelo": true,
+  "fuentes_activas": [],
+  "filtros_globales": {},
+  "ultima_modificacion": null,
+  "notas_usuario": ""
+}
